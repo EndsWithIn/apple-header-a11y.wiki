@@ -11,5 +11,3 @@ The full documents live in the repository root:
 * `apple-header-keyboard-a11y-findings-2026-12-08.md` — findings
 * `globalheader-a11y-patch-all-2026-12-08.md` — patch set
 * `globalheader.umd.js` — shipped baseline (166,301 B, 91 lines, FNV-1a `cc901dc0`)
-
-Nothing was deployed; apple.com is untouched.
